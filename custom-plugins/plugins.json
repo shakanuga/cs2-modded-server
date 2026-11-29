@@ -20,7 +20,7 @@
       "name": "Warcraft",
       "repo": "NightFuryPrime/CS2-Warcraft-Plugin",
       "asset": "*.zip",
-      "version": "4.2.0",
+      "version": "4.3.2",
       "dirs": [
         {
           "marker": "WarcraftPlugin.dll",

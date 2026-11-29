@@ -6,7 +6,7 @@
   "compilationOptions": {},
   "targets": {
     ".NETCoreApp,Version=v10.0": {
-      "WarcraftPlugin/4.2.0": {
+      "WarcraftPlugin/4.3.1": {
         "dependencies": {
           "CounterStrikeSharp.API": "1.0.381",
           "Dapper": "2.1.100",
@@ -797,7 +797,7 @@
     }
   },
   "libraries": {
-    "WarcraftPlugin/4.2.0": {
+    "WarcraftPlugin/4.3.1": {
       "type": "project",
       "serviceable": false,
       "sha512": ""
